@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nurbs-curve-lab"
+version = "0.1.0"
+description = "Bezier and NURBS curve geometry from first principles: knot insertion and removal, exact degree elevation, Bezier clipping, curve fitting, arc length"
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+authors = [{ name = "Mohammad Hossinzehi" }]
+dependencies = []
+
+[project.scripts]
+nurbs-lab = "nurbs_lab.cli:main"
+
+[tool.setuptools]
+packages = ["nurbs_lab"]
